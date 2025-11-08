@@ -1,0 +1,219 @@
+body{
+  margin: 0;
+  box-sizing: 0;
+
+}
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+nav img{
+  margin-left:20px ;
+}
+#unlist{
+  display: none;
+  display: flex;
+  justify-content: space-around;
+  padding-right: 30px;
+  gap: 50px;
+    margin-right:50px;
+
+/* background-color: green; */
+}
+#unlist{
+  display: block;
+}
+
+.list{
+    list-style-type: none;
+    /* display: inline;
+float: left; */
+/* padding: 50px; */
+}
+.list a{
+  text-decoration-color: brown
+color(srgb red green blue);
+}
+
+
+/* #Btn{
+  padding-top: 20px;
+} */
+
+/* .nav {
+    position: relative; 
+    background-image: url("img/IMG2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+
+  
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: left;
+} */
+
+.nav::before {
+    content: "";
+    position: left;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); 
+   
+}
+
+
+.nav{
+  display: flex;
+  position: left;
+    z-index: 2; 
+    color: red;
+}
+
+
+
+#titre_menu{
+
+text-align: center;
+
+}
+.menu{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+font-family: sans-serif;
+
+
+
+
+
+ 
+  display: grid;
+
+  grid-template-columns:20% 20% 20% 20% 20%;
+  text-align: center;
+}
+#card1{
+  border: 2px solid black;
+  width: 250px;
+background-color: greenyellow;
+
+}
+#card2{
+  border: 2px solid black;
+  width:  250px;
+background-color: greenyellow;
+
+}
+#card3{
+  border: 2px solid black;
+  width: 250px;
+background-color: greenyellow;
+
+}
+#card4{
+  border: 2px solid black;
+  width:  250px;
+background-color: greenyellow;
+}
+#card5{
+  border: 2px solid black;
+  width: 250px;
+background-color: greenyellow;
+}
+#card6{
+  border: 2px solid black;
+  width:  250px;
+background-color: greenyellow;
+
+}
+#button{
+  border: 2px solid black;
+  width:  20px;
+background-color: red;
+
+}
+/* 
+#plat1{
+    width: 100%;
+  height: 100%
+
+   
+}
+#plat2{
+    width: 300px;
+  height: 400px
+
+   
+}
+#plat3{
+  width: 300px;
+  height: 400px
+
+}
+#plat4{
+    background-image: url("img/plat04.jpg");
+    width: 300px;
+  height: 400px
+
+   
+}
+#plat5{
+    background-image: url("img/plat05.jpg");
+ width: 300px;
+  height: 400px
+ 
+   
+} */
+
+
+@media screen and (max-width : 410px){
+     
+}
+
+
+
+
+.parent{
+  
+  padding: 10px;
+  width: 400px;
+  display: grid;
+
+  grid-template-columns:1fr 1fr 1fr;
+background-color: gray ;
+width: 100%;
+}
+body{
+  background-color: aquamarine;
+
+}
+ form{
+ 
+  background-color: blanchedalmond ;
+ border-radius: 10px;
+  margin: 0px;
+position: absolute;
+top: 50%;
+left:  50%;
+transform: translate(-50% ,-50%);
+font-family: 'Roboto' , sans-serif;
+font-weight: bold
+ 
+}
+form h1{
+  font: size 20px; 
+
+}
+form .separation{
+  width: 100%;
+  height: 1px;
+  background-color: cadetblue;
+
+}
